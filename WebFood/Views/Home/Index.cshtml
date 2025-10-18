@@ -1,0 +1,45 @@
+﻿@using WebFood.Model.Entities
+@model Tuple<List<Product>, List<Product>, List<Category>>
+
+    <!-- Top Product -->
+    <div class="container-fluid py-5">
+    <div class="container py-5">
+        <div class="text-center mx-auto mb-5" style="max-width: 700px;">
+            <h1 class="display-4">Sản Phẩm Bán Chạy Nhất</h1>
+            <p>Nơi đây có những sản phẩm bán chạy nhất bên chúng tôi .</p>
+        </div>
+        <div class="row g-4">
+            @foreach (var item in Model.Item2)
+            {
+                var like = item.Star;
+                var dislike = 5 - like;
+
+                <div class="col-lg-6 col-xl-4">
+                    <div class="p-4 rounded bg-light">
+                        <div class="row align-items-center">
+                            <div class="col-6">
+                                <img src="~/img/@item.Thumbnail" class="img-fluid rounded-circle w-100" alt="">
+                            </div>
+                            <div class="col-6">
+                                <a href="#" class="h5">@item.Name</a>
+                                <div class="d-flex my-3">
+                                    @for (int i = 0; i < like; i++)
+                                    {
+                                        <i class="fas fa-star text-primary"></i>
+                                    }
+                                    @for (int i = 0; i < dislike; i++)
+                                    {
+                                        <i class="fas fa-star"></i>
+                                    }
+                                </div>
+                                <h4 class="mb-3">3.12 $</h4>
+                                <a asp-action="AddToCart" asp-controller="Cart" asp-route-id="@item.Id" class="btn border border-secondary rounded-pill px-3 text-primary"><i class="fa fa-shopping-bag me-2 text-primary"></i> Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+    <!-- Top Product -->
