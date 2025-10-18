@@ -1,0 +1,11 @@
+D:\LearnBackEnd\WebFood\WebFood.Irepository\bin\Release\net8.0\WebFood.Irepository.deps.json
+D:\LearnBackEnd\WebFood\WebFood.Irepository\bin\Release\net8.0\WebFood.Irepository.dll
+D:\LearnBackEnd\WebFood\WebFood.Irepository\bin\Release\net8.0\WebFood.Irepository.pdb
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\WebFood.Irepository.GeneratedMSBuildEditorConfig.editorconfig
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\WebFood.Irepository.AssemblyInfoInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\WebFood.Irepository.AssemblyInfo.cs
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\WebFood.Irepository.csproj.CoreCompileInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\WebFood.Irepository.dll
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\refint\WebFood.Irepository.dll
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\WebFood.Irepository.pdb
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Release\net8.0\ref\WebFood.Irepository.dll

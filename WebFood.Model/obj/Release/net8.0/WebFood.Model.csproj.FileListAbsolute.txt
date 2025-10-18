@@ -1,0 +1,14 @@
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Release\net8.0\WebFood.Model.deps.json
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Release\net8.0\WebFood.Model.runtimeconfig.json
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Release\net8.0\WebFood.Model.dll
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Release\net8.0\WebFood.Model.pdb
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.csproj.AssemblyReference.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.AssemblyInfoInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.AssemblyInfo.cs
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.csproj.CoreCompileInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.dll
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\refint\WebFood.Model.dll
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.pdb
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\WebFood.Model.genruntimeconfig.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Release\net8.0\ref\WebFood.Model.dll

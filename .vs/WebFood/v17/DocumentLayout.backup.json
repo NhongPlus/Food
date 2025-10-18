@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B7A8E2A-5195-4C48-A1AD-8F42585F49AE}|WebFood.Model\\WebFood.Model.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood.model\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B7A8E2A-5195-4C48-A1AD-8F42585F49AE}|WebFood.Model\\WebFood.Model.csproj|solutionrelative:webfood.model\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\views\\user\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\views\\user\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\views\\user\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\views\\user\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\AppData\\Local\\SourceServer\\fd43ceed3fa66a905fc86af0e25d1ebc77318494e8e9b4021fab8961b89a4c29\\src\\coreclr\\System.Private.CoreLib\\src\\System\\Threading\\Monitor.CoreCLR.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|c:\\users\\admin\\onedrive\\l\u01B0u drive\\onedrive\\m\u00E1y t\u00EDnh\\nguyen_ngoc_bao_long\\webfood\\webfood\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{188B6E01-F8FC-413B-8E12-4E4E8A07B867}|WebFood\\WebFood.csproj|solutionrelative:webfood\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "WebFood\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Controllers\\CartController.cs",
+              "RelativeToolTip": "WebFood\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:35:52.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "WebFood\\Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "WebFood\\Controllers\\ShopController.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAA8wBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:35:52.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAkwCMAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:35:52.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:52.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "WebFood\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:52.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:35:52.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:52.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAI0AAAAAAAAAAAA7wGsAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:52.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebFood\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebFood\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:35:52.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:52.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood.Model\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "WebFood.Model\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood.Model\\Entities\\Product.cs",
+              "RelativeToolTip": "WebFood.Model\\Entities\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:35:52.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Monitor.CoreCLR.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\AppData\\Local\\SourceServer\\fd43ceed3fa66a905fc86af0e25d1ebc77318494e8e9b4021fab8961b89a4c29\\src\\coreclr\\System.Private.CoreLib\\src\\System\\Threading\\Monitor.CoreCLR.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\SourceServer\\fd43ceed3fa66a905fc86af0e25d1ebc77318494e8e9b4021fab8961b89a4c29\\src\\coreclr\\System.Private.CoreLib\\src\\System\\Threading\\Monitor.CoreCLR.cs",
+              "ToolTip": "C:\\Users\\admin\\AppData\\Local\\SourceServer\\fd43ceed3fa66a905fc86af0e25d1ebc77318494e8e9b4021fab8961b89a4c29\\src\\coreclr\\System.Private.CoreLib\\src\\System\\Threading\\Monitor.CoreCLR.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\SourceServer\\fd43ceed3fa66a905fc86af0e25d1ebc77318494e8e9b4021fab8961b89a4c29\\src\\coreclr\\System.Private.CoreLib\\src\\System\\Threading\\Monitor.CoreCLR.cs",
+              "ViewState": "AQIAAJAAAAAAAAAAAAAcwJsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-09T23:15:54.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DangKy.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\User\\DangKy.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Views\\User\\DangKy.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\User\\DangKy.cshtml",
+              "RelativeToolTip": "WebFood\\Views\\User\\DangKy.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAzwDYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\User\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Views\\User\\DangNhap.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\User\\DangNhap.cshtml",
+              "RelativeToolTip": "WebFood\\Views\\User\\DangNhap.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AQIAAAIAAAAAAAAAAAA6wCQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebFood\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAIAAAAAAAAAAAA6wCwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebFood\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebFood\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebFood\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebFood\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\L\u01B0u drive\\OneDrive\\M\u00E1y t\u00EDnh\\NGUYEN_NGOC_BAO_LONG\\WebFood\\WebFood\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebFood\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:35:53.024Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

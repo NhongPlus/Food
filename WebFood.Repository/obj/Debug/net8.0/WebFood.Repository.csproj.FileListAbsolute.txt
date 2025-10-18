@@ -1,0 +1,34 @@
+D:\LearnBackEnd\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Repository.deps.json
+D:\LearnBackEnd\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Repository.dll
+D:\LearnBackEnd\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Repository.pdb
+D:\LearnBackEnd\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Irepository.dll
+D:\LearnBackEnd\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Model.dll
+D:\LearnBackEnd\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Irepository.pdb
+D:\LearnBackEnd\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Model.pdb
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.csproj.AssemblyReference.cache
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.AssemblyInfoInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.AssemblyInfo.cs
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.csproj.CoreCompileInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.csproj.CopyComplete
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.dll
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\refint\WebFood.Repository.dll
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.pdb
+D:\LearnBackEnd\WebFood\WebFood.Repository\obj\Debug\net8.0\ref\WebFood.Repository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Repository.deps.json
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Repository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Repository.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Irepository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Model.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Irepository.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\bin\Debug\net8.0\WebFood.Model.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood..BD3DEEC3.Up2Date
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\refint\WebFood.Repository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\WebFood.Repository.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Repository\obj\Debug\net8.0\ref\WebFood.Repository.dll

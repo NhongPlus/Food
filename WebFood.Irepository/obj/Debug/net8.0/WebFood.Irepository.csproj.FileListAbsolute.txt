@@ -1,0 +1,22 @@
+D:\LearnBackEnd\WebFood\WebFood.Irepository\bin\Debug\net8.0\WebFood.Irepository.deps.json
+D:\LearnBackEnd\WebFood\WebFood.Irepository\bin\Debug\net8.0\WebFood.Irepository.dll
+D:\LearnBackEnd\WebFood\WebFood.Irepository\bin\Debug\net8.0\WebFood.Irepository.pdb
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.GeneratedMSBuildEditorConfig.editorconfig
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.AssemblyInfoInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.AssemblyInfo.cs
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.csproj.CoreCompileInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.dll
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\refint\WebFood.Irepository.dll
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.pdb
+D:\LearnBackEnd\WebFood\WebFood.Irepository\obj\Debug\net8.0\ref\WebFood.Irepository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\bin\Debug\net8.0\WebFood.Irepository.deps.json
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\bin\Debug\net8.0\WebFood.Irepository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\bin\Debug\net8.0\WebFood.Irepository.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\refint\WebFood.Irepository.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\WebFood.Irepository.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Irepository\obj\Debug\net8.0\ref\WebFood.Irepository.dll

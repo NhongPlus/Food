@@ -1,0 +1,28 @@
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.deps.json
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.runtimeconfig.json
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.dll
+D:\LearnBackEnd\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.pdb
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.csproj.AssemblyReference.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.AssemblyInfoInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.AssemblyInfo.cs
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.csproj.CoreCompileInputs.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.dll
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\refint\WebFood.Model.dll
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.pdb
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.genruntimeconfig.cache
+D:\LearnBackEnd\WebFood\WebFood.Model\obj\Debug\net8.0\ref\WebFood.Model.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.deps.json
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.runtimeconfig.json
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\bin\Debug\net8.0\WebFood.Model.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\refint\WebFood.Model.dll
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.pdb
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\WebFood.Model.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Lưu drive\OneDrive\Máy tính\NGUYEN_NGOC_BAO_LONG\WebFood\WebFood.Model\obj\Debug\net8.0\ref\WebFood.Model.dll
